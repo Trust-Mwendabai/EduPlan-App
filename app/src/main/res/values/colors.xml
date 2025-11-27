@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color Palette -->
+    <color name="colorPrimary">#3F51B5</color> <!-- Indigo -->
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorPrimaryLight">#C5CAE9</color>
+
+    <!-- Accent Color -->
+    <color name="colorAccent">#FF4081</color> <!-- Pink -->
+
+    <!-- Text Colors -->
+    <color name="textColorPrimary">#212121</color>
+    <color name="textColorSecondary">#757575</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cardview_light_background">#F5F5F5</color>
+    <color name="background_light">#FAFAFA</color>
+
+    <!-- UI Feedback Colors -->
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorSuccessLight">#C8E6C9</color>
+    <color name="colorWarning">#FFC107</color>
+    <color name="colorWarningLight">#FFF9C4</color>
+    <color name="colorInfo">#2196F3</color>
+    <color name="colorInfoLight">#BBDEFB</color>
+    <color name="colorDanger">#F44336</color>
+    <color name="colorDangerLight">#FFCDD2</color>
+
+    <!-- Launcher Icon Background -->
+    <color name="ic_launcher_background">#3F51B5</color>
+</resources>

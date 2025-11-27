@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,10 A90,90 0 1,1 100,190 A90,90 0 1,1 100,10 Z" />
+
+    <!-- Book shape -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M60,50 L60,150 Q60,160 70,160 L130,160 Q140,160 140,150 L140,50 Q140,40 130,40 L70,40 Q60,40 60,50 Z" />
+
+    <!-- Book spine -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M60,50 L70,50 L70,160 L60,150 Z" />
+
+    <!-- Pages -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,55 L135,55 L135,75 L75,75 Z" />
+
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M75,85 L135,85 L135,105 L75,105 Z" />
+
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M75,115 L135,115 L135,135 L75,135 Z" />
+
+    <!-- Pencil/pen icon -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M110,70 L125,55 L135,65 L120,80 Z" />
+
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M115,75 L130,60 L135,65 L120,80 Z" />
+
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M145,120 L155,130 L170,110"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillType="evenOdd" />
+
+</vector>

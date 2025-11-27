@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Graduation Cap (Mortarboard) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,25 L84,40 L54,55 L24,40 Z" />
+
+    <!-- Cap Top -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M54,25 L54,45 L84,40 L84,40 Z" />
+
+    <!-- Cap Band -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,40 L24,45 Q24,48 27,48 L81,48 Q84,48 84,45 L84,40" />
+
+    <!-- Tassel String -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M54,45 L54,65" />
+
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M50,65 L58,65 L58,75 L50,75 Z" />
+
+    <!-- Tassel Fringe -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M50,75 L52,80 M54,75 L54,80 M56,75 L56,80 M58,75 L58,80" />
+
+</vector>
